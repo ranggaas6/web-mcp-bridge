@@ -27,3 +27,7 @@ server/servers.json
 
 # Servidor MCP de YouTube (local, contiene credenciales de Google)
 youtube-mcp-server-main/
+
+server/.playwright-mcp/
+
+server/servers.json.pre_aws*
