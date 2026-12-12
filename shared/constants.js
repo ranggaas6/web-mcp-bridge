@@ -138,6 +138,7 @@ export const SUPPORTED_URL_PATTERNS = [
   'https://gemini.google.com/*',
   'https://claude.ai/*',
   'https://chat.deepseek.com/*',
+  'https://www.meta.ai/*',
   'https://grok.com/*',
   'https://*.grok.com/*',
   'https://grok.x.ai/*',
